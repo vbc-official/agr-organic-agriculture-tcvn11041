@@ -1,0 +1,17 @@
+{
+  "name": "agr-organic-agriculture-tcvn11041",
+  "displayName": "Chuẩn hóa quy trình sản xuất Nông nghiệp hữu cơ theo TCVN 11041",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/agr-organic-agriculture-tcvn11041",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn hóa quy trình sản xuất Nông nghiệp hữu cơ theo TCVN 11041 - lộ trình chuyển đổi đất, thiết lập vùng đệm cách ly | AI Skill Nông nghiệp OCOP & ESG",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill agr-organic-agriculture-tcvn11041 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho agr-organic-agriculture-tcvn11041"
+  ]
+}
